@@ -11,8 +11,8 @@ The Xyna Process Modeller contains all data of the [Xyna Modeller](https://githu
 * [Xyna Factory Manager](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Factory-Manager)
 * [Xyna Process Monitor](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Monitor)
 * [Xyna Access Control](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Access-Control)
-* [ZETA]link
+* [ZETA]link???
 * [Xyna Test Factory](https://github.com/GIP-SmartMercial/xyna/wiki/Test-Factory)
-* [Xyna Yggdrasil]link
+* [Xyna Yggdrasil]link???
 
 
