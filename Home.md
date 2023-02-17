@@ -9,7 +9,14 @@ To build the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-
 folder structure can be found in /impl/projects/xyna/src/app/xfm/
 | Folder | Explanation |
 | ------------- | ------------- |
-| api | | 
+| acm | | 
+| factorymanager | | 
+| playground | | 
+| processmodeller| | 
+| processmonitor| | 
+| testfactory| | 
+| yggdrasil| | 
+| zeta | |
 
 ### Further Information
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
@@ -18,6 +25,5 @@ folder structure can be found in /impl/projects/xyna/src/app/xfm/
 * [Xyna Process Monitor](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Monitor)
 * [Xyna Access Control](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Access-Control)
 * [Xyna Test Factory](https://github.com/GIP-SmartMercial/xyna/wiki/Test-Factory)
-* [Xyna DHCP Manager]link???
 * [Xyna Yggdrasil]link???
 * [ZETA]link???
