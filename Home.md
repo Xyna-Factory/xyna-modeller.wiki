@@ -6,6 +6,10 @@ The [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
 To build the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller), use the Ant scripts from the [installation](https://github.com/GIP-SmartMercial/xyna-factory/tree/main/installation/build) folder.
 
 ### Code Explanation
+folder structure can be found in /impl/projects/xyna/src/app/xfm/
+| Folder | Explanation |
+| ------------- | ------------- |
+| api | | 
 
 ### Further Information
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
