@@ -3,6 +3,7 @@
 The [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller) contains the applications that are relevant from design time right to production. Graphical and intuitive usability have been at the heart of the program’s design while interfaces for the development in external tools are supplied for technical implementations.
 
 ### Build
+To build the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller), use the Ant scripts from the [installation](https://github.com/GIP-SmartMercial/xyna-factory/tree/main/installation/build) folder.
 
 ### Code Explanation
 
