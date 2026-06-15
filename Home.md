@@ -14,12 +14,12 @@ The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/
 | ------------- | ------------- |
 | acm | [Application/Access Control Management](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Access-Control) |
 | factorymanager | [Configuration and ressource management](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Factory-Manager) |
+| locale| [Localization](https://github.com/Xyna-Factory/xyna-zeta/wiki/I18n) | 
 | playground | Experimental and demo features |
 | processmodeller | [Tool for graphical modelling of processes](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Modeller) |
 | processmonitor | [Monitoring of Orders, Capacities/Vetos](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Monitor) |
 | testfactory | [Automatic testing](https://github.com/Xyna-Factory/xyna/wiki/Test-Factory) |
 | yggdrasil | Frontend integration layer |
-| zeta | [Framework for Xyna-GUIs](https://github.com/Xyna-Factory/xyna-zeta/wiki) |
 
 ### Further Information
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
