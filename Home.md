@@ -14,11 +14,11 @@ The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/
 | ------------- | ------------- |
 | acm | [Application/Access Control Management](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Access-Control) |
 | factorymanager | [Configuration and ressource management](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Factory-Manager) |
-| playground | [Experimental and demo features](https://github.com/Xyna-Factory/xyna/wiki/Playground) |
+| playground | Experimental and demo features |
 | processmodeller | [Tool for graphical modelling of processes](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Modeller) |
 | processmonitor | [Monitoring of Orders, Capacities/Vetos](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Monitor) |
 | testfactory | [Automatic testing](https://github.com/Xyna-Factory/xyna/wiki/Test-Factory) |
-| yggdrasil | [Frontend integration layer](https://github.com/Xyna-Factory/xyna/wiki/Yggdrasil) |
+| yggdrasil | Frontend integration layer |
 | zeta | [Framework for Xyna-GUIs](https://github.com/Xyna-Factory/xyna-zeta/wiki) |
 
 ### Further Information
@@ -29,4 +29,4 @@ The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/
 * [Xyna Access Control](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Access-Control)
 * [Xyna Test Factory](https://github.com/GIP-SmartMercial/xyna/wiki/Test-Factory)
 * [Xyna Yggdrasil]link???
-* [ZETA]link???
+* [Xyna Zeta](https://github.com/Xyna-Factory/xyna-zeta/wiki)
