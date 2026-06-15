@@ -7,16 +7,19 @@ To build the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-
 
 ### Code Explanation
 The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/](https://github.com/GIP-SmartMercial/xyna-modeller/tree/main/impl/projects/xyna/src/app/xfm)
+
+### Code Explanation
+
 | Folder | Explanation |
 | ------------- | ------------- |
-| acm | | 
-| factorymanager | | 
-| playground | | 
-| processmodeller| | 
-| processmonitor| | 
-| testfactory| | 
-| yggdrasil| | 
-| zeta | |
+| acm | [Application/Access Control Management](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Access-Control) |
+| factorymanager | [Configuration and ressource management](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Factory-Manager) |
+| playground | [Experimental and demo features](https://github.com/Xyna-Factory/xyna/wiki/Playground) |
+| processmodeller | [Tool for graphical modelling of precesses](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Modeller) |
+| processmonitor | [Monitoring of Orders, Capacities/Vetos](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Monitor) |
+| testfactory | [Automatic testing](https://github.com/Xyna-Factory/xyna/wiki/Test-Factory) |
+| yggdrasil | [Frontend integration layer](https://github.com/Xyna-Factory/xyna/wiki/Yggdrasil) |
+| zeta | [Framework for Xyna-GUIs](https://github.com/Xyna-Factory/xyna-zeta/wiki) |
 
 ### Further Information
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
