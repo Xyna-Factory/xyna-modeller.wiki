@@ -19,7 +19,7 @@ The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/
 | processmodeller | [Tool for graphical modelling of processes](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Modeller) |
 | processmonitor | [Monitoring of Orders, Capacities/Vetos](https://github.com/Xyna-Factory/xyna/wiki/Xyna-Process-Monitor) |
 | testfactory | [Automatic testing](https://github.com/Xyna-Factory/xyna/wiki/Test-Factory) |
-| yggdrasil | Frontend integration layer |
+| yggdrasil | [Frontend integration layer](https://github.com/Xyna-Factory/xyna-yggdrasil/wiki) |
 
 ### Further Information
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
@@ -28,5 +28,5 @@ The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/
 * [Xyna Process Monitor](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Monitor)
 * [Xyna Access Control](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Access-Control)
 * [Xyna Test Factory](https://github.com/GIP-SmartMercial/xyna/wiki/Test-Factory)
-* [Xyna Yggdrasil]link???
+* [Xyna Yggdrasil](https://github.com/Xyna-Factory/xyna-yggdrasil/wiki)
 * [Xyna Zeta](https://github.com/Xyna-Factory/xyna-zeta/wiki)
