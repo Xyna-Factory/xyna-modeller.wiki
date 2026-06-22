@@ -21,6 +21,7 @@ The following folder structure can be found in [/impl/projects/xyna/src/app/xfm/
 | yggdrasil | [Frontend integration layer](https://github.com/Xyna-Factory/xyna-yggdrasil/wiki) |
 
 ### Further Information
+* [Xyna](https://github.com/Xyna-Factory/xyna/wiki)
 * [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller)
 * [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller)
 * [Xyna Factory Manager](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Factory-Manager)
